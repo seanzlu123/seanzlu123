@@ -165,6 +165,8 @@ Former competitive player. Beat the **Cloud9 Wild Rift team**.
 <tr>
 <td width="50%" valign="top">
 
+<img align="right" src="./assets/delta-force-field-marshal.png" width="78" alt="Delta Force Field Marshal badge" />
+
 ### Delta Force
 
 Highest rank **Field Marshal**  
@@ -172,6 +174,8 @@ Personal best of **197 kills** in one match.
 
 </td>
 <td width="50%" valign="top">
+
+<img align="right" src="./assets/marvel-rivals-grandmaster.png" width="78" alt="Marvel Rivals Grandmaster badge" />
 
 ### Marvel Rivals
 
@@ -182,6 +186,8 @@ Peak rank **Grandmaster** · Season 0
 </tr>
 </table>
 
+<!-- Delta Force rank chart https://www.ldshop.gg/blog/guide/delta-force-best-strategy-win-ranking.html -->
+<!-- Marvel Rivals Grandmaster https://rivalstracker.com/images/DanIcon/img_rank_dan_06.png -->
 <!-- Wild Rift Challenger badge from Riot Games, Ranked Overview (article 360052776453) -->
 <!-- Ascendant 3 icon via Valorant-API, competitive tier 23, 03621f52-342b-cf4e-4f86-9350a49c6d04 -->
 
