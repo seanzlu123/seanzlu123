@@ -11,6 +11,18 @@
 
 </div>
 
+## 👋 about me
+
+Hey, I’m Sean! I’m a senior studying computer science at Penn State. I spend a lot of time wearing AirPods, which is how Jarvis started. I wanted to see how much I could get done without taking my phone out of my pocket.
+
+I used to play Wild Rift competitively. These days, if I’m online late, I’m probably debugging something or queueing for “one last game.”
+
+## 💡 what I’m interested in
+
+- **Robotics** — How can a robot tell it missed a grasp before it tries to move an empty hand?
+- **Voice assistants** — I want to be able to interrupt an assistant, change my mind mid-sentence, and have it keep up.
+- **AI and learning** — What makes a hint useful when you’re solving the next problem on your own?
+
 ## 🛰️ sean.exe
 
 ```text
@@ -38,7 +50,7 @@ I worked on prompt optimization and evaluated how well agents could complete tas
 <tr>
 <td width="50%" valign="top">
 
-### 🎧 Jarvis.io
+### 🎧 [Jarvis.io](https://github.com/seanzlu123/Jarvis.io)
 
 I built an iPhone assistant I can talk to through AirPods. It streams audio over WebSockets and can check the weather using my location with permission.
 
@@ -141,6 +153,8 @@ Peak rank **Ascendant 3**
 </td>
 <td width="50%" valign="top">
 
+<img align="right" src="./assets/wild-rift-challenger.png" width="78" alt="Wild Rift Challenger badge" />
+
 ### League of Legends: Wild Rift
 
 Peak rank **Challenger**  
@@ -168,6 +182,7 @@ Peak rank **Grandmaster** · Season 0
 </tr>
 </table>
 
+<!-- Wild Rift Challenger badge from Riot Games, Ranked Overview (article 360052776453) -->
 <!-- Ascendant 3 icon via Valorant-API, competitive tier 23, 03621f52-342b-cf4e-4f86-9350a49c6d04 -->
 
 <img src="./assets/snake.svg" width="100%" alt="Animated snake crossing my public GitHub contribution calendar through December 22, 2026" />
