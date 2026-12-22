@@ -13,15 +13,15 @@
 
 ## 👋 about me
 
-Hey, I’m Sean! I’m a senior studying computer science at Penn State. I spend a lot of time wearing AirPods, which is how Jarvis started. I wanted to see how much I could get done without taking my phone out of my pocket.
+Hey, I’m Sean Lu! I’m 23 and a senior studying computer science at Penn State. I grew up in Houston, Texas, and even after a few years in Pennsylvania, I’m still rooting for the Houston Texans on Sundays.
 
-I used to play Wild Rift competitively. These days, if I’m online late, I’m probably debugging something or queueing for “one last game.”
+I’ve always had a competitive streak. I used to play Wild Rift competitively, and I still love a good ranked game with friends.
 
 ## 💡 what I’m interested in
 
-- **Robotics** — How can a robot tell it missed a grasp before it tries to move an empty hand?
-- **Voice assistants** — I want to be able to interrupt an assistant, change my mind mid-sentence, and have it keep up.
-- **AI and learning** — What makes a hint useful when you’re solving the next problem on your own?
+What drew me to computer science was the freedom to take an idea and build something I could actually use. These days, I’m especially interested in **applied AI** and how we bring artificial intelligence into everyday software and hardware.
+
+When I think about the future of computing, I picture software that can pick up where I left off across different apps and devices that can sense and respond to their surroundings. I want to help build products that make those interactions feel natural.
 
 ## 🛰️ sean.exe
 
